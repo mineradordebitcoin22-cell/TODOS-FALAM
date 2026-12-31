@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: tdj-voz
+    runtime: docker
+    healthCheckPath: /health
+    plan: free
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
